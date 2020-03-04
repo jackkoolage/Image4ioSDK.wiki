@@ -34,7 +34,7 @@
 1. Compress
 
 # CodeMap:
-![codemap](https://i.postimg.cc/3JryFtFg/dz-codemap.png)
+![codemap](https://i.postimg.cc/FK1nJndz/io-codemap.png)
 
 # Code simple:
 ```vb
