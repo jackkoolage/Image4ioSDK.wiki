@@ -16,22 +16,22 @@
 
 
 # List of functions:
-**Management**
-* ImageMetadata
-* ImageCopy
-* ImageMove
-* ImageDelete
-* FolderDelete
-* FolderCreate
-* FolderList
-* Upload
-* UploadMultiable
-* UploadRemotely
+> **Management**
+> * ImageMetadata
+> * ImageCopy
+> * ImageMove
+> * ImageDelete
+> * FolderDelete
+> * FolderCreate
+> * FolderList
+> * Upload
+> * UploadMultiable
+> * UploadRemotely
 
-**Transformation**
-* ToWebP
-* Resize
-* Compress
+> **Transformation**
+> * ToWebP
+> * Resize
+> * Compress
 
 # CodeMap:
 ![codemap](https://i.postimg.cc/FK1nJndz/io-codemap.png)
