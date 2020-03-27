@@ -16,7 +16,7 @@
 
 
 # List of functions:
-> **Management**
+**Management**
 > * ImageMetadata
 > * ImageCopy
 > * ImageMove
@@ -28,7 +28,7 @@
 > * UploadMultiable
 > * UploadRemotely
 
-> **Transformation**
+**Transformation**
 > * ToWebP
 > * Resize
 > * Compress
